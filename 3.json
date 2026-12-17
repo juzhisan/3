@@ -16,16 +16,6 @@
       "switchable": 1
     },
     {
-      "key": "央视频",
-      "name": "🦋 央视频(关梯)",
-      "type": 3,
-      "api": "./py_cctv23.py",
-      "ext": "",
-      "searchable": 1,
-      "quickSearch": 1,
-      "category": "综合"
-    },
-    {
             "key": "配置中心",
             "name": "配置｜潇洒",
             "type": 3,
@@ -81,34 +71,60 @@
             "searchable": 0
         },   
         {"key":"聚合短剧","name":"🐑短剧┃（羊）","type":3,"api":"./非凡资源[资].js"},
-      {
+        {
+            "key": "星辰影视",
+            "name": "星辰 • 影视",
+            "type": 3,
+            "api": "csp_XingChen"
+        },
+        {
+            "key": "旺旺影视",
+            "name": "旺旺 • 影视",
+            "type": 3,
+            "api": "csp_Wwys",
+            "ext": "https://vip.wwgz.cn:5200"
+        },
+        {
             "key": "独播影视",
-            "name": "独播｜影视",
+            "name": "独播 • 影视",
             "type": 3,
             "api": "csp_Duboku"
         },
         {
-            "key": "金牌影视",
-            "name": "金牌｜影视",
-            "type": 3,
-            "api": "csp_Jpys",
-            "ext": "https://m.610pkea.com,https://y2s52n7.com,https://m.hkybqufgh.com,https://m.sizhengxt.com,https://m.9zhoukj.com,https://m.sizhengxt.com,https://m.jiabaide.cn"
-        },
-        {
             "key": "瓜子影视",
-            "name": "瓜子｜影视",
+            "name": "瓜子 • 影视",
             "type": 3,
-            "api": "csp_Gz360"
+            "api": "csp_Gz360",
+            "ext": {
+                "site":[
+                    "https://sdapi.wjwyms.com",
+                    "https://apinew.uozvr.com",
+                    "https://api.w32z7vtd.com",
+                    "https://apinew.qksov.com",
+                    "https://apinew.qwepe.com",
+                    "https://gzapi.45366fut.com",
+                    "https://gzapi.n55zw7th.com",
+                    "https://gzapi.tt9butrf.com",
+                    "https://gzapi.unggfd5u.com"
+                ]
+            }
         },
         {
             "key": "厂长影视",
-            "name": "厂长｜影视",
+            "name": "厂长 • 影视",
             "type": 3,
             "api": "csp_Czsapp",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://cz01.vip"
+            "ext": "https://www.4kcz.com"
+        },
+        {
+            "key": "金牌影视",
+            "name": "金牌 • 影视",
+            "type": 3,
+            "api": "csp_Jpys",
+            "ext": "https://www.sunnafh.com,https://m.sizhengxt.com,https://m.jiabaide.cn"
         },
         {
             "key": "骚火影视",
@@ -128,15 +144,6 @@
             "ext": {
                 "url": "http://v.rbotv.cn"
             }
-        },
-        {
-            "key": "云播",
-            "name": "云播 • APP",
-            "type": 3,
-            "api": "csp_AppYB",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
         },
         {
             "key": "咕噜",
@@ -298,19 +305,6 @@
                 "dataIv": "hagYExMdMkeWfemK",
                 "init": "initV122",
                 "ua": "okhttp/3.10.0"
-            }
-        },
-        {
-            "key": "魔方",
-            "name": "魔方 • APP",
-            "type": 3,
-            "api": "csp_AppGet",
-            "searchable": 1,
-            "changeable": 1,
-            "ext": {
-                "url": "https://www.douy32mf.top",
-                "dataKey": "1234567887654321",
-                "dataIv": "1234567887654321"
             }
         },
         {
@@ -520,6 +514,24 @@
                 "site":[
                     "https://www.hdmoli.com",
                     "https://www.hdmoli.pro"
+                ]
+            },
+            "timeout": 60
+        },
+        {
+            "key": "泡沫",
+            "name": "泡沫 • 4K",
+            "type": 3,
+            "api": "csp_Pomo",
+            "searchable": 1,
+            "quickSearch": 1,
+            "ext": {
+                "site":[
+                    "https://pomo.mom",
+                    "https://pomo4k.mom",
+                    "https://www.omo1.cc",
+                    "https://www.omo2.cc",
+                    "https://www.omo3.cc"
                 ]
             },
             "timeout": 60
