@@ -146,6 +146,33 @@
             }
         },
         {
+            "key": "一起影视",
+            "name": "一起 • APP",
+            "type": 3,
+            "api": "csp_AppYQK",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0
+        },
+        {
+            "key": "天鹅",
+            "name": "天鹅 • APP",
+            "type": 3,
+            "api": "csp_AppTe",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0
+        },
+        {
+            "key": "看么",
+            "name": "看么 • APP",
+            "type": 3,
+            "api": "csp_KanJuMe",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0
+        },
+        {
             "key": "咕噜",
             "name": "咕噜 • APP",
             "type": 3,
